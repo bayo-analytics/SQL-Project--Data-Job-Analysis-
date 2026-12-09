@@ -52,6 +52,8 @@ Here is the breakdown of the top data analyst jobs in 2023:
 - **Wide Salary Range:** Top 10 paying data analysts roles span from $184,000 to $650,000, indicating significant salary potential in the field.
 - **Diverse Employers:** Companies like SmartAsset, Meta, and AT&T are among those offering high salaries, showing a broad interest across different industries.
 - **Job Title Variety:** There is a high diversity in job titles, from Data Analyst to Director of Analystics, reflecting varied roles and specializations within data analytics.
+💡
+![Top Paying Roles](assets\top_paying_data_analyst_roles.png)
 # What I learned
 # Conclusions
 
